@@ -1,6 +1,8 @@
 In Flutter, die Funktion **void main() { runApp(const MyApp()); }** ist der Einstiegspunkt der Anwendung. Hier ist eine detaillierte Erklärung:
 
+```
 void main() { runApp(const MyApp()); }
+```
 
 **void main():**
 
@@ -8,11 +10,11 @@ Dies ist die Hauptfunktion und der Einstiegspunkt jeder Dart-Anwendung. Wenn die
 
 **runApp:**
 
-runApp ist eine von Flutter bereitgestellte Funktion, die das übergebene Widget anzeigt und die Widget-Hierarchie der Anwendung erstellt. Sie setzt den übergebenen Widget-Baum als Wurzel der App fest und zeigt ihn auf dem Bildschirm an.
+**runApp** ist eine von Flutter bereitgestellte Funktion, die das übergebene Widget anzeigt und die Widget-Hierarchie der Anwendung erstellt. Sie setzt den übergebenen Widget-Baum als Wurzel der App fest und zeigt ihn auf dem Bildschirm an.
 
 **const MyApp():**
 
-MyApp ist das Haupt-Widget der Anwendung. Das Schlüsselwort const vor MyApp bedeutet, dass das Widget unveränderlich ist und zur Kompilierzeit erstellt werden kann, was die Leistung verbessert. const kann nur verwendet werden, wenn das Widget und alle seine Kind-Widgets unveränderlich sind.
+**MyApp** ist das Haupt-Widget der Anwendung. Das Schlüsselwort **const** vor **MyApp** bedeutet, dass das Widget unveränderlich ist und zur Kompilierzeit erstellt werden kann, was die Leistung verbessert. **const** kann nur verwendet werden, wenn das Widget und alle seine Kind-Widgets unveränderlich sind.
 
 Beispiel:
 Hier ist ein einfaches Beispiel einer Flutter-Anwendung, um dies zu veranschaulichen:
