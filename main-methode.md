@@ -74,17 +74,3 @@ void main() => runApp(const MyApp());
 ```
 Dies funktioniert genauso wie die längere Version, ist jedoch kürzer und prägnanter.
 
-Zusammenfassung
-void main() { runApp(const MyApp()); }:
-
-Die main-Funktion ist der Einstiegspunkt der Dart-Anwendung.
-runApp startet die Flutter-Anwendung.
-
-const MyApp() ist das Haupt-Widget der Anwendung, das unveränderlich ist
-
-Kurzschreibweise:
-```
-void main() => runApp(const MyApp());
-```
-Dies ist eine verkürzte Version der main-Funktion, wenn sie nur eine Anweisung enthält.
-Diese Schreibweise kann den Code kompakter und lesbarer machen, besonders bei einfachen Funktionsdefinitionen.
