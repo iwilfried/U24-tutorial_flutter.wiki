@@ -4,6 +4,7 @@ Erweiterung zu MVVM-Architektur
 MVVM trennt die Geschäftslogik (Model) und die Benutzeroberfläche (View) durch ein ViewModel, das die Logik und Datenbindung übernimmt.
 
 Verzeichnisstruktur erweitern:
+```
 my_project/
 ├── android/
 ├── ios/
@@ -22,6 +23,7 @@ my_project/
 ├── test/
 ├── pubspec.yaml
 └── README.md
+```
 Beispiel für Model, ViewModel und View:
 flashcard_model.dart (Model):
 
@@ -89,6 +91,7 @@ Erweiterung zu BLoC-Architektur
 BLoC (Business Logic Component) verwendet Streams, um Datenfluss und Zustandsverwaltung zu handhaben.
 
 Verzeichnisstruktur erweitern:
+```
 my_project/
 ├── android/
 ├── ios/
@@ -113,6 +116,7 @@ my_project/
 ├── test/
 ├── pubspec.yaml
 └── README.md
+```
 Beispiel für BLoC, Event und State:
 flashcard_event.dart (Event):
 
