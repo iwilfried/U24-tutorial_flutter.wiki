@@ -23,7 +23,9 @@ my_project/
 └── README.md
 ```
 **Beispielcode für die MVC-Architektur**
-Model
+
+**Model**
+
 Das Model repräsentiert die Daten und die Logik, um auf diese Daten zuzugreifen und sie zu bearbeiten.
 
 flashcard_model.dart:
@@ -34,7 +36,9 @@ class Flashcard {
 
   Flashcard({required this.question, required this.answer});
 }
-View
+
+**View**
+
 Die View ist für die Darstellung der Daten verantwortlich. Sie empfängt Daten vom Controller und zeigt diese an.
 
 flashcard_view.dart:
@@ -75,7 +79,9 @@ class FlashcardView extends StatelessWidget {
     );
   }
 }
-Controller
+
+**Controller**
+
 Der Controller bearbeitet die Benutzereingaben, ruft die entsprechenden Daten vom Model ab und aktualisiert die View.
 
 flashcard_controller.dart:
@@ -92,7 +98,9 @@ class FlashcardController {
     ];
   }
 }
-Verwendung in main.dart
+
+**Verwendung in main.dart**
+
 main.dart:
 
 import 'package:flutter/material.dart';
@@ -114,5 +122,7 @@ class MyApp extends StatelessWidget {
     );
   }
 }
-Zusammenfassung
+
+**Zusammenfassung**
+
 Diese Struktur und Beispielcode zeigen, wie man eine MVC-Architektur in Flutter umsetzen kann. Diese Architektur trennt die Logik (Controller) von den Daten (Model) und der Darstellung (View), was zu einem gut strukturierten und wartbaren Code führt. Flutter's flexibles und leistungsfähiges Widget-System ermöglicht es, verschiedene Architekturen wie MVC, MVVM oder BLoC problemlos zu implementieren.
