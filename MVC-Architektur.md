@@ -28,6 +28,7 @@ my_project/
 
 Das Model repräsentiert die Daten und die Logik, um auf diese Daten zuzugreifen und sie zu bearbeiten.
 
+```
 flashcard_model.dart:
 
 class Flashcard {
@@ -36,11 +37,13 @@ class Flashcard {
 
   Flashcard({required this.question, required this.answer});
 }
+```
 
 **View**
 
 Die View ist für die Darstellung der Daten verantwortlich. Sie empfängt Daten vom Controller und zeigt diese an.
 
+````
 flashcard_view.dart:
 
 import 'package:flutter/material.dart';
@@ -79,11 +82,13 @@ class FlashcardView extends StatelessWidget {
     );
   }
 }
+```
 
 **Controller**
 
 Der Controller bearbeitet die Benutzereingaben, ruft die entsprechenden Daten vom Model ab und aktualisiert die View.
 
+```
 flashcard_controller.dart:
 
 import '../models/flashcard_model.dart';
@@ -98,6 +103,7 @@ class FlashcardController {
     ];
   }
 }
+```
 
 **Verwendung in main.dart**
 
@@ -122,6 +128,7 @@ class MyApp extends StatelessWidget {
     );
   }
 }
+```
 
 **Zusammenfassung**
 
