@@ -2,13 +2,13 @@ Die Standardarchitektur eines neu erstellten Flutter-Projekts hat keine spezifis
 
 Diese Struktur ist bewusst minimal und flexibel gehalten, um Entwicklern eine Grundlage zu bieten, die sie leicht an ihre spezifischen Bedürfnisse und bevorzugten Architekturpatterns anpassen können.
 
-Merkmale der Standardarchitektur
+**Merkmale der Standardarchitektur**
+
 Widget-basierte Struktur:
 
 Die gesamte Benutzeroberfläche (UI) in Flutter besteht aus Widgets, die sich rekursiv zusammensetzen. Jedes UI-Element, von kleinsten Knöpfen bis hin zu komplexen Layouts, ist ein Widget.
 
 Single Entry Point:
-
 Die main.dart-Datei enthält den Einstiegspunkt der Anwendung und startet das Hauptwidget (MyApp).
 Einfache Zustandsverwaltung:
 
